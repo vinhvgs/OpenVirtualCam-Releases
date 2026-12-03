@@ -1,11 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.3/OpenVirtualCam-v1.3.apk",
-  "sha256": "5304c4ea71fc9aa03c3730f4294e090499d2258afa57256e851e778d0c5ba16d",
+  "versionCode": 6,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.4/OpenVirtualCam-v1.4.apk",
+  "sha256": "c1706416f90b1b73831292c6bfcfdfe3e1287a97903c15f7d84f8432c70296ed",
   "notes": [
-    "Tích hợp hệ thống License Key online (Cloudflare Workers + ECDSA P-256)",
-    "Tự động cập nhật trực tiếp qua GitHub Releases",
-    "Ký bằng Release Keystore cố định"
+    "Thêm thanh tiến trình (%) và hiển thị kích thước video (MB) khi chọn/nạp video",
+    "Hỗ trợ gói key dùng thử 3 giờ trên trang quản trị"
   ]
 }
