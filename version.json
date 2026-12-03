@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.5/OpenVirtualCam-v1.5.apk",
-  "sha256": "e6888300e1744d9a214542a486f7accffbc98c30f454386423f51952d9be776d",
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.6/OpenVirtualCam-v1.6.apk",
+  "sha256": "9c3985d680f45acc2de08064e4df5148fb739607897f7017492d2a6480a7ee86",
   "notes": [
-    "Hỗ trợ 1 key sử dụng nhiều thiết bị cùng lúc (cấu hình số máy/key trên Web Admin)",
-    "Thêm nút 'Gỡ / Đổi key' để khách tự giải phóng slot chuyển sang máy mới ngay lập tức",
-    "Thêm nút 'Chuyển key sang máy này' khi hết slot thiết bị (giới hạn 1 lần/24 giờ để chống chia sẻ key)"
+    "Tăng cường bảo mật Lớp 1 + Lớp 2 (R8 làm rối toàn bộ lớp nội bộ + thư viện Native C++ libvcam_guard.so)",
+    "Ẩn URL server, ECDSA Public Key và kiểm tra chứng chỉ ký APK trong mã máy C++",
+    "Hỗ trợ 1 key nhiều máy, khách tự gỡ/chuyển thiết bị và thanh tiến trình nạp video"
   ]
 }
