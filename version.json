@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.12",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.12/OpenVirtualCam-v1.12.apk",
-  "sha256": "fff4eff35609e13054094f7bcdec4df33bc62ad5982e9b08f2a66501ae32b0c3",
+  "versionCode": 15,
+  "versionName": "1.13",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.13/OpenVirtualCam-v1.13.apk",
+  "sha256": "e2c160990b6df2959fb58e1c1d81ba8139d45093fba30ca1247fcbb8c5939790",
   "notes": [
-    "Sửa lỗi chuyển 4 chế độ âm thanh (Mic / Video / Mic+Video / Im lặng) bị kẹt theo tiếng video khi đang phát",
-    "Đồng bộ trực tiếp chế độ âm thanh & âm lượng Mic/Video trong cả VideoFrameProvider và vòng lặp AudioInjector monitor (chu kỳ 350ms, tự phục hồi khi có lỗi)",
-    "Bổ sung kiểm tra CRC khi giải nén libvcam_audio.so và fail-closed kiểm tra hướng stream AAudio"
+    "Sửa lỗi giọng nói video bị biến dạng (truyền đúng sampleRate/channelCount từ Java AudioRecord sang C++, tự đo sample rate cho luồng C++ thuần, chặn fill kép giữa AAudio và libaudioclient)",
+    "Sửa triệt để nút Bật/Tắt Camera Ảo: reset sạch session khi tắt và tự chuyển nóng qua lại giữa Cam ảo <-> Camera thật ngay trên TikTok",
+    "Đồng bộ cấu hình IPC tức thì qua RAM + SharedPreferences không qua runBlocking giúp cả 4 chế độ âm thanh (Mic / Video / Mic+Video / Im lặng) đổi ngay lập tức"
   ]
 }
