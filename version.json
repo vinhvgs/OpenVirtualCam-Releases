@@ -1,10 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.8/OpenVirtualCam-v1.8.apk",
-  "sha256": "820d56a68603b7a7c49774ea5cf1551a83483353c6fd1552dc7c576495bb6497",
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.9/OpenVirtualCam-v1.9.apk",
+  "sha256": "2676e875fe1f6530cb3e4fbe2091f194f7de5e235d218eb32db213c688d39f13",
   "notes": [
-    "Chuyển máy chủ bản quyền sang tên miền riêng vcam.vinhmkt.net (không còn bị chặn DNS *.workers.dev bởi nhà mạng Việt Nam)",
-    "Tích hợp đầy đủ bảo vệ Lớp 1+2, tự động phát video khi mở camera, 1 key nhiều máy và khách tự đổi máy"
+    "Sửa triệt để lỗi vẫn phát tiếng Micro thay vì tiếng Video trên TikTok (nạp NativeAudio ngay từ đầu + luồng monitor tự cập nhật chế độ âm thanh)",
+    "Bổ sung hook AAudio Callback Mode (AAudioStreamBuilder_setDataCallback) và đọc chính xác sampleRate/channels/format từ libaudioclient.so",
+    "Đồng bộ âm thanh mượt theo đồng hồ video (ngưỡng 200ms chống giật/rè), hỗ trợ giải mã PCM Float & chống ghi đè 2 lần Java/Native"
   ]
 }
