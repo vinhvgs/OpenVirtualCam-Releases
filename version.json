@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.10/OpenVirtualCam-v1.10.apk",
-  "sha256": "93bbc5884be610731d68cc087f8ba555e0144b283b60ff2c13abc1c890776a7a",
+  "versionCode": 13,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.11/OpenVirtualCam-v1.11.apk",
+  "sha256": "6df12770e82d1055f559d1cb5f316909f3c1d6b2ed8b15f3e83c779c35948945",
   "notes": [
-    "Sửa lỗi ShadowHook pending khiến Java AudioRecord fallback bị tắt sai khi native hook chưa kích hoạt",
-    "Bổ sung hook AudioRecord::set và AudioRecord::read kèm cờ chống ghi đè kép ở tầng libaudioclient",
-    "Giải mã âm thanh 2 pha (phát tức thì sau ~0.2s trên video dài và nâng cấp liền mạch lên file mmap)"
+    "Thêm chế độ âm thanh Mic + Video trộn trực tiếp giọng micro với tiếng video kèm bộ giới hạn chống vỡ tiếng (C++ & Java)",
+    "Thêm 2 thanh trượt chỉnh riêng Âm lượng Mic và Âm lượng Video (0%–150%) theo thời gian thực",
+    "Thêm Cửa sổ nổi trên ứng dụng khác: thu gọn thành icon kéo thả tự hít mép màn hình, chạm để bung bảng điều khiển nhanh ngay trên TikTok"
   ]
 }
