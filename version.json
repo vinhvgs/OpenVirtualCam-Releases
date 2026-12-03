@@ -1,12 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.0/OpenVirtualCam-v2.0.apk",
-  "sha256": "10d0a89eea0e46279183b07453fa66a328571e34df9b2a2c84ec3cdfe32d9898",
+  "versionCode": 21,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.1/OpenVirtualCam-v2.1.apk",
+  "sha256": "07bbf792c8b2fa662cb21f69c1651891ca63934a0c576b2770cd9a686e0648ec",
   "notes": [
-    "Nâng cấp thanh âm lượng Mic & Video sang đường cong cảm nhận 0%–200% (tối đa +12 dB) kèm chống vỡ tiếng, thay đổi độ to/nhỏ rõ rệt ngay cả khi ứng dụng bật AGC.",
-    "Hỗ trợ chỉnh âm lượng Mic trực tiếp ở cả chế độ Micro thật và Mic + Video.",
-    "Cập nhật đồng bộ thanh trượt tức thì qua RAM không giật lag trên cả app chính và cửa sổ nổi.",
-    "Giữ nguyên trọn bộ 4 chế độ âm thanh chuẩn, giọng video tự nhiên, bật/tắt camera ảo trực tiếp và cửa sổ nổi thu gọn."
+    "Sửa triệt để lỗi méo giọng / lệch tần số lấy mẫu trên Android 13–16: hỗ trợ đầy đủ chữ ký AudioRecord::set mới (wp<IAudioRecordCallback>) và các hàm getHalSampleRate/getHalFormat/getHalChannelCount cho cả 64-bit và 32-bit.",
+    "Giữ âm thanh Video ở 0%–100% hoàn toàn nguyên bản không nén màu, giới hạn boost Video ở +6 dB (tránh vỡ/méo khi tăng trên 100%) trong khi Mic vẫn boost tới +12 dB.",
+    "Reset biên ring-buffer khi AudioRecord tái sử dụng vùng nhớ, tách cursor độc lập cho từng luồng AAudio và chuẩn hóa PTS khởi đầu cho video đã cắt/chỉnh sửa."
   ]
 }
