@@ -1,11 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.13/OpenVirtualCam-v1.13.apk",
-  "sha256": "e2c160990b6df2959fb58e1c1d81ba8139d45093fba30ca1247fcbb8c5939790",
+  "versionCode": 16,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.14/OpenVirtualCam-v1.14.apk",
+  "sha256": "ef3e618b3cd8ab814e0deef8c81eec4f2078278958d419759cff6ce0e2beef2c",
   "notes": [
-    "Sửa lỗi giọng nói video bị biến dạng (truyền đúng sampleRate/channelCount từ Java AudioRecord sang C++, tự đo sample rate cho luồng C++ thuần, chặn fill kép giữa AAudio và libaudioclient)",
-    "Sửa triệt để nút Bật/Tắt Camera Ảo: reset sạch session khi tắt và tự chuyển nóng qua lại giữa Cam ảo <-> Camera thật ngay trên TikTok",
-    "Đồng bộ cấu hình IPC tức thì qua RAM + SharedPreferences không qua runBlocking giúp cả 4 chế độ âm thanh (Mic / Video / Mic+Video / Im lặng) đổi ngay lập tức"
+    "Viết lại lõi âm thanh C++ theo đúng kiến trúc vòng đệm AudioFlinger (ArState ring-buffer pointer delta + gObtainDepth == 1 + bỏ hook AudioRecord::read chồng lấn) giống app gốc để giọng nói video trong trẻo 100% không méo",
+    "Đồng bộ nhịp video bằng PLL siêu êm (±2% trong ngưỡng 30–400ms) và gộp kênh Stereo -> Mono bằng trung bình (L+R)/2",
+    "Thêm cờ đánh dấu mixedUntilRaw để chế độ Mic + Video chỉ trộn mỗi frame đúng 1 lần, không trộn chồng át Mic",
+    "Thêm cờ attached chống gắn hook lặp trong VirtualCamModule và đồng bộ cấu hình nguyên tử trực tiếp từ DataStore edit"
   ]
 }
