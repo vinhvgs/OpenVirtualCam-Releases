@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.6/OpenVirtualCam-v1.6.apk",
-  "sha256": "9c3985d680f45acc2de08064e4df5148fb739607897f7017492d2a6480a7ee86",
+  "versionCode": 9,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.7/OpenVirtualCam-v1.7.apk",
+  "sha256": "c7b156bb8e953f54ed40d676d6f2dd223cedb77ec7fd795033111599cd4dfe0a",
   "notes": [
-    "Tăng cường bảo mật Lớp 1 + Lớp 2 (R8 làm rối toàn bộ lớp nội bộ + thư viện Native C++ libvcam_guard.so)",
-    "Ẩn URL server, ECDSA Public Key và kiểm tra chứng chỉ ký APK trong mã máy C++",
-    "Hỗ trợ 1 key nhiều máy, khách tự gỡ/chuyển thiết bị và thanh tiến trình nạp video"
+    "Sửa lỗi camera ảo kích hoạt nhưng không phát video trên TikTok (bổ sung EGLExt presentation timestamp, truyền đầy đủ MediaCodec sampleFlags và xử lý EOS khi lặp video)",
+    "Tự động phát/tiếp tục video khi mở camera trên app đích (hook CameraCaptureSession.setRepeatingRequest) và tự động đổi video ngay lập tức khi chọn video mới",
+    "Sửa lỗi nạp thư viện NativeGuard/NativeAudio trong chế độ LSPatch Integrated"
   ]
 }
