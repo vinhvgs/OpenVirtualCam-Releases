@@ -1,11 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.7/OpenVirtualCam-v1.7.apk",
-  "sha256": "c7b156bb8e953f54ed40d676d6f2dd223cedb77ec7fd795033111599cd4dfe0a",
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.8/OpenVirtualCam-v1.8.apk",
+  "sha256": "820d56a68603b7a7c49774ea5cf1551a83483353c6fd1552dc7c576495bb6497",
   "notes": [
-    "Sửa lỗi camera ảo kích hoạt nhưng không phát video trên TikTok (bổ sung EGLExt presentation timestamp, truyền đầy đủ MediaCodec sampleFlags và xử lý EOS khi lặp video)",
-    "Tự động phát/tiếp tục video khi mở camera trên app đích (hook CameraCaptureSession.setRepeatingRequest) và tự động đổi video ngay lập tức khi chọn video mới",
-    "Sửa lỗi nạp thư viện NativeGuard/NativeAudio trong chế độ LSPatch Integrated"
+    "Chuyển máy chủ bản quyền sang tên miền riêng vcam.vinhmkt.net (không còn bị chặn DNS *.workers.dev bởi nhà mạng Việt Nam)",
+    "Tích hợp đầy đủ bảo vệ Lớp 1+2, tự động phát video khi mở camera, 1 key nhiều máy và khách tự đổi máy"
   ]
 }
