@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.9/OpenVirtualCam-v1.9.apk",
-  "sha256": "2676e875fe1f6530cb3e4fbe2091f194f7de5e235d218eb32db213c688d39f13",
+  "versionCode": 12,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.10/OpenVirtualCam-v1.10.apk",
+  "sha256": "93bbc5884be610731d68cc087f8ba555e0144b283b60ff2c13abc1c890776a7a",
   "notes": [
-    "Sửa triệt để lỗi vẫn phát tiếng Micro thay vì tiếng Video trên TikTok (nạp NativeAudio ngay từ đầu + luồng monitor tự cập nhật chế độ âm thanh)",
-    "Bổ sung hook AAudio Callback Mode (AAudioStreamBuilder_setDataCallback) và đọc chính xác sampleRate/channels/format từ libaudioclient.so",
-    "Đồng bộ âm thanh mượt theo đồng hồ video (ngưỡng 200ms chống giật/rè), hỗ trợ giải mã PCM Float & chống ghi đè 2 lần Java/Native"
+    "Sửa lỗi ShadowHook pending khiến Java AudioRecord fallback bị tắt sai khi native hook chưa kích hoạt",
+    "Bổ sung hook AudioRecord::set và AudioRecord::read kèm cờ chống ghi đè kép ở tầng libaudioclient",
+    "Giải mã âm thanh 2 pha (phát tức thì sau ~0.2s trên video dài và nâng cấp liền mạch lên file mmap)"
   ]
 }
