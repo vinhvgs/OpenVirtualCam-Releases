@@ -1,12 +1,12 @@
 {
-  "versionCode": 16,
-  "versionName": "1.14",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v1.14/OpenVirtualCam-v1.14.apk",
-  "sha256": "ef3e618b3cd8ab814e0deef8c81eec4f2078278958d419759cff6ce0e2beef2c",
+  "versionCode": 20,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.0/OpenVirtualCam-v2.0.apk",
+  "sha256": "10d0a89eea0e46279183b07453fa66a328571e34df9b2a2c84ec3cdfe32d9898",
   "notes": [
-    "Viết lại lõi âm thanh C++ theo đúng kiến trúc vòng đệm AudioFlinger (ArState ring-buffer pointer delta + gObtainDepth == 1 + bỏ hook AudioRecord::read chồng lấn) giống app gốc để giọng nói video trong trẻo 100% không méo",
-    "Đồng bộ nhịp video bằng PLL siêu êm (±2% trong ngưỡng 30–400ms) và gộp kênh Stereo -> Mono bằng trung bình (L+R)/2",
-    "Thêm cờ đánh dấu mixedUntilRaw để chế độ Mic + Video chỉ trộn mỗi frame đúng 1 lần, không trộn chồng át Mic",
-    "Thêm cờ attached chống gắn hook lặp trong VirtualCamModule và đồng bộ cấu hình nguyên tử trực tiếp từ DataStore edit"
+    "Nâng cấp thanh âm lượng Mic & Video sang đường cong cảm nhận 0%–200% (tối đa +12 dB) kèm chống vỡ tiếng, thay đổi độ to/nhỏ rõ rệt ngay cả khi ứng dụng bật AGC.",
+    "Hỗ trợ chỉnh âm lượng Mic trực tiếp ở cả chế độ Micro thật và Mic + Video.",
+    "Cập nhật đồng bộ thanh trượt tức thì qua RAM không giật lag trên cả app chính và cửa sổ nổi.",
+    "Giữ nguyên trọn bộ 4 chế độ âm thanh chuẩn, giọng video tự nhiên, bật/tắt camera ảo trực tiếp và cửa sổ nổi thu gọn."
   ]
 }
