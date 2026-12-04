@@ -1,11 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.1/OpenVirtualCam-v2.1.apk",
-  "sha256": "07bbf792c8b2fa662cb21f69c1651891ca63934a0c576b2770cd9a686e0648ec",
+  "versionCode": 22,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.2/OpenVirtualCam-v2.2.apk",
+  "sha256": "4b961da5f656b37edbdf0e93b095f57918541c54e12280d0cf09e1da5d5cdba3",
   "notes": [
-    "Sửa triệt để lỗi méo giọng / lệch tần số lấy mẫu trên Android 13–16: hỗ trợ đầy đủ chữ ký AudioRecord::set mới (wp<IAudioRecordCallback>) và các hàm getHalSampleRate/getHalFormat/getHalChannelCount cho cả 64-bit và 32-bit.",
-    "Giữ âm thanh Video ở 0%–100% hoàn toàn nguyên bản không nén màu, giới hạn boost Video ở +6 dB (tránh vỡ/méo khi tăng trên 100%) trong khi Mic vẫn boost tới +12 dB.",
-    "Reset biên ring-buffer khi AudioRecord tái sử dụng vùng nhớ, tách cursor độc lập cho từng luồng AAudio và chuẩn hóa PTS khởi đầu cho video đã cắt/chỉnh sửa."
+    "Hỗ trợ đầy đủ Android 17 (API 37) và thiết bị trang bộ nhớ 16 KiB (Pixel / máy mới): biên dịch libvcam_audio.so & libvcam_guard.so chuẩn ELF 16 KiB (-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON).",
+    "Build lại bộ LSPatch hỗ trợ Android 17 (căn lề ZIP 16 KiB cho toàn bộ .so/origin.apk + vá lỗi crash SIGSEGV jfieldID bit-55 khi mở TikTok trên Android 17) và ký bằng release keystore OpenVirtualCam."
   ]
 }
