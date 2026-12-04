@@ -1,10 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.2/OpenVirtualCam-v2.2.apk",
-  "sha256": "4b961da5f656b37edbdf0e93b095f57918541c54e12280d0cf09e1da5d5cdba3",
+  "versionCode": 23,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.3/OpenVirtualCam-v2.3.apk",
+  "sha256": "af4efa9c321039876a1abc46c13d811f7ca7c849619a9b6573fc5432dca0b893",
   "notes": [
-    "Hỗ trợ đầy đủ Android 17 (API 37) và thiết bị trang bộ nhớ 16 KiB (Pixel / máy mới): biên dịch libvcam_audio.so & libvcam_guard.so chuẩn ELF 16 KiB (-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON).",
-    "Build lại bộ LSPatch hỗ trợ Android 17 (căn lề ZIP 16 KiB cho toàn bộ .so/origin.apk + vá lỗi crash SIGSEGV jfieldID bit-55 khi mở TikTok trên Android 17) và ký bằng release keystore OpenVirtualCam."
+    "Sửa triệt để lỗi âm thanh video bị lặp lại sau ~10–12 giây trên video dài: chặn tranh chấp file cache PCM giữa nhiều process của TikTok bằng FileLock đa tiến trình và file xác thực .meta.",
+    "Nâng cấp giải mã âm thanh lên Progressive Checkpoints (12s -> 45s -> 120s -> 240s -> full) giúp video dài 30–60 phút đồng bộ liên tục ngay từ giây đầu mà không chờ hết toàn bộ file.",
+    "Giữ đầy đủ hỗ trợ Android 17 (API 37) và thiết bị trang bộ nhớ 16 KiB từ v2.2."
   ]
 }
