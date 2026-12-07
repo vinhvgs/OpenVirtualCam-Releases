@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.3/OpenVirtualCam-v2.3.apk",
-  "sha256": "af4efa9c321039876a1abc46c13d811f7ca7c849619a9b6573fc5432dca0b893",
+  "versionCode": 24,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.4/OpenVirtualCam-v2.4.apk",
+  "sha256": "679d74e8e167e352091d179aa4d6c93abf72e227c22db90ac5550e2a6b83b223",
   "notes": [
-    "Sửa triệt để lỗi âm thanh video bị lặp lại sau ~10–12 giây trên video dài: chặn tranh chấp file cache PCM giữa nhiều process của TikTok bằng FileLock đa tiến trình và file xác thực .meta.",
-    "Nâng cấp giải mã âm thanh lên Progressive Checkpoints (12s -> 45s -> 120s -> 240s -> full) giúp video dài 30–60 phút đồng bộ liên tục ngay từ giây đầu mà không chờ hết toàn bộ file.",
-    "Giữ đầy đủ hỗ trợ Android 17 (API 37) và thiết bị trang bộ nhớ 16 KiB từ v2.2."
+    "Gửi thông tin thiết bị (Model, Android, LAN IP, phiên bản, chữ ký) lên cổng quản lý vcam.vinhmkt.net.",
+    "Tăng độ ổn định bản quyền: tự thử lại 3 lần, bỏ qua proxy MITM (Proxy.NO_PROXY), mở rộng đệm mất mạng lên 4 giờ.",
+    "Nâng cấp lớp bảo vệ C++ libvcam_guard.so: phát hiện TracerPid, Frida & sửa đổi APK, tự động báo động Telegram Admin."
   ]
 }
