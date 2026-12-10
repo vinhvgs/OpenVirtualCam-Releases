@@ -1,12 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.6/OpenVirtualCam-v2.6.apk",
-  "sha256": "a4a13334332963af1f193873dfd82874731226f9067e4a0d7ec69f17669dd9a0",
+  "versionCode": 27,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.7/OpenVirtualCam-v2.7.apk",
+  "sha256": "7b2cd68c663bf10523224b7d6bf19009d2a6ff9411b20055343c56e4d34ff4aa",
   "notes": [
-    "Hỗ trợ chọn 1 hoặc nhiều video cùng lúc và quản lý danh sách phát (sắp xếp, xóa lẻ, phát lại từ đầu).",
-    "Nâng cấp Popup nổi: đổi nóng video trực tiếp ngay trên TikTok (Trước/Tiếp/Danh sách xổ xuống/Thêm nhiều video).",
-    "Hỗ trợ 3 chế độ phát video ngay trong Popup & app chính: Lặp 1 bài, Tự chuyển bài tuần tự, Ngẫu nhiên.",
-    "Tối ưu chuyển đổi âm thanh & tương thích trực tiếp với bản TikTok Patch v2.5 không cần patch lại."
+    "Bổ sung đủ 4 nút chọn góc xoay trực tiếp (0°, 90°, 180°, 270°) ngay trong Popup nổi.",
+    "Nâng cấp nút Lật gương nổi bật trạng thái Bật/Tắt rõ ràng trong Popup.",
+    "Giữ nguyên toàn bộ tính năng chọn nhiều video, đổi bài nhanh và 3 chế độ phát (Lặp 1 bài / Tự chuyển / Ngẫu nhiên)."
   ]
 }
