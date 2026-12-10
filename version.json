@@ -1,11 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.7/OpenVirtualCam-v2.7.apk",
-  "sha256": "7b2cd68c663bf10523224b7d6bf19009d2a6ff9411b20055343c56e4d34ff4aa",
+  "versionCode": 28,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.8/OpenVirtualCam-v2.8.apk",
+  "sha256": "f25a9f3257eeda250a85d9507aa9f8be0a8c36255a0617c949c600befb4ddb83",
   "notes": [
-    "Bổ sung đủ 4 nút chọn góc xoay trực tiếp (0°, 90°, 180°, 270°) ngay trong Popup nổi.",
-    "Nâng cấp nút Lật gương nổi bật trạng thái Bật/Tắt rõ ràng trong Popup.",
-    "Giữ nguyên toàn bộ tính năng chọn nhiều video, đổi bài nhanh và 3 chế độ phát (Lặp 1 bài / Tự chuyển / Ngẫu nhiên)."
+    "Gọn giao diện cập nhật OTA: ẩn hoàn toàn đường dẫn máy chủ cập nhật trong hộp thoại.",
+    "Đầy đủ 4 nút chọn góc xoay trực tiếp (0°, 90°, 180°, 270°) và đổi nhiều video ngay trong Popup nổi."
   ]
 }
