@@ -1,11 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.4/OpenVirtualCam-v2.4.apk",
-  "sha256": "679d74e8e167e352091d179aa4d6c93abf72e227c22db90ac5550e2a6b83b223",
+  "versionCode": 26,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.6/OpenVirtualCam-v2.6.apk",
+  "sha256": "a4a13334332963af1f193873dfd82874731226f9067e4a0d7ec69f17669dd9a0",
   "notes": [
-    "Gửi thông tin thiết bị (Model, Android, LAN IP, phiên bản, chữ ký) lên cổng quản lý vcam.vinhmkt.net.",
-    "Tăng độ ổn định bản quyền: tự thử lại 3 lần, bỏ qua proxy MITM (Proxy.NO_PROXY), mở rộng đệm mất mạng lên 4 giờ.",
-    "Nâng cấp lớp bảo vệ C++ libvcam_guard.so: phát hiện TracerPid, Frida & sửa đổi APK, tự động báo động Telegram Admin."
+    "Hỗ trợ chọn 1 hoặc nhiều video cùng lúc và quản lý danh sách phát (sắp xếp, xóa lẻ, phát lại từ đầu).",
+    "Nâng cấp Popup nổi: đổi nóng video trực tiếp ngay trên TikTok (Trước/Tiếp/Danh sách xổ xuống/Thêm nhiều video).",
+    "Hỗ trợ 3 chế độ phát video ngay trong Popup & app chính: Lặp 1 bài, Tự chuyển bài tuần tự, Ngẫu nhiên.",
+    "Tối ưu chuyển đổi âm thanh & tương thích trực tiếp với bản TikTok Patch v2.5 không cần patch lại."
   ]
 }
