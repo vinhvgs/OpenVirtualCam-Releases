@@ -1,11 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "2.10",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.10/OpenVirtualCam-v2.10.apk",
-  "sha256": "3fc4c34fe07087570aae82dbc8417caf3decccebca1d5f067507806a4b3f8073",
-  "signature": "MEUCIHYNWJgLpNpuHpJLBTCH0fXQAj5hMjTe48ATQup1PpsOAiEA3DeIAFFR+mx4WhnmK8P/C91FKvpFRbW33HwSqnMUo8w=",
+  "versionCode": 31,
+  "versionName": "3.00",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.00/OpenVirtualCam-v3.00.apk",
+  "sha256": "3714b095ce861e94afcfb32ded716cc3a13fb2992adf09606f1ed92ec103776f",
+  "signature": "MEUCIQDwXkUo2GpNetUjrksaiP51fe/S89Fh8WPlEfKRVg7ojAIgHCzh3dsZnvC8gEZzKG2m2A2fbadr1YVbD6M+3226xoI=",
   "notes": [
-    "Bổ sung Anti-Fingerprint GPU Shader (chống trùng hash khung hình): tự động biến thiên vi mô GPU (dịch khung siêu nhỏ, cân bằng sáng/trắng, ánh sáng nền & vi nhiễu cảm biến CMOS theo từng khung hình và từng vòng lặp).",
-    "Thêm công tắc bật/tắt trực tiếp 'Chống trùng hash khung hình' trong màn hình chính và nút 'Chống hash' trên Popup nổi (mặc định Bật)."
+    "Anti-Audio-Fingerprint (C++ & Java): biến thiên vi mô pitch (+/-0.32%), EQ phổ nhẹ (+/-0.3 dB) & nhiễu nền phòng tự nhiên -55 dB giúp không trùng audio hash giữa các vòng lặp.",
+    "Chuyển cảnh Fade mượt (FBO Crossfade 450ms + giữ khung 30fps, không tháo EGLSurface) kèm audio fade-in 60ms khi đổi bài trong Playlist — loại bỏ hoàn toàn khựng hình / chớp đen.",
+    "Tích hợp cùng Anti-Fingerprint GPU Shader 4 lớp dưới 1 công tắc 'Chống trùng hash Hình & Tiếng' trong app chính và Popup nổi."
   ]
 }
