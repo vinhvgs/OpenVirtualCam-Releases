@@ -1,12 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.9/OpenVirtualCam-v2.9.apk",
-  "sha256": "8c4710cab6de9a06fc7661a4fdfcd38dd0d47cebeb329e85fe02159a5506d374",
-  "signature": "MEUCICrZpnqJvQOPECdn/LRwoCYeF9F+UNBQa0/Vve3PQpclAiEAwk3Z0A5L5xTCIzYnbn5VaBReUpWzaVVnHGAcLMI84OQ=",
+  "versionCode": 30,
+  "versionName": "2.10",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v2.10/OpenVirtualCam-v2.10.apk",
+  "sha256": "3fc4c34fe07087570aae82dbc8417caf3decccebca1d5f067507806a4b3f8073",
+  "signature": "MEUCIHYNWJgLpNpuHpJLBTCH0fXQAj5hMjTe48ATQup1PpsOAiEA3DeIAFFR+mx4WhnmK8P/C91FKvpFRbW33HwSqnMUo8w=",
   "notes": [
-    "Tăng cường bảo mật cầu nối IPC, xác thực chữ ký số ECDSA cho bản cập nhật OTA và khóa lùi giờ offline.",
-    "Loại bỏ hoàn toàn độ trễ khi chuyển đổi video liên tục trong danh sách phát và tối ưu độ ổn định Camera2.",
-    "Hỗ trợ đầy đủ âm thanh giọng đọc chèn trực tiếp trên chế độ Mic gốc 100% và tự dọn bộ nhớ phiên live dài."
+    "Bổ sung Anti-Fingerprint GPU Shader (chống trùng hash khung hình): tự động biến thiên vi mô GPU (dịch khung siêu nhỏ, cân bằng sáng/trắng, ánh sáng nền & vi nhiễu cảm biến CMOS theo từng khung hình và từng vòng lặp).",
+    "Thêm công tắc bật/tắt trực tiếp 'Chống trùng hash khung hình' trong màn hình chính và nút 'Chống hash' trên Popup nổi (mặc định Bật)."
   ]
 }
