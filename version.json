@@ -1,13 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "3.01",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.01/OpenVirtualCam-v3.01.apk",
-  "sha256": "119d6a7eccd96707b71a08a105fed3042cb46775a0964c57b03d495791474f6f",
-  "signature": "MEUCIQC8OuHqbEA96gWdEc+0xpVav3P8kpJlU/bt2zIi49mLbAIgbYvmW2WvlATxCpUGvWpoeWVhyby0UVr212pl2zs7uTU=",
+  "versionCode": 33,
+  "versionName": "3.02",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.02/OpenVirtualCam-v3.02.apk",
+  "sha256": "b1dd89a5fd183a6ef78e5ed7dcd7679e6f04f07729cc8f9b75b0df4f9e60b426",
+  "signature": "MEUCIQC1TmjhUjF9R26Ir5e/3jVFkdVYERzXjdHyK/Jhujb0EgIgE2/ijLfTcQ81YPgxKHKDce53Ol88Qp6N69YkcuxgfOU=",
   "notes": [
-    "Nâng cấp DSP chống trùng hash âm thanh (LFO kép + nội suy bậc 3 Catmull-Rom) giữ đồng bộ hình/tiếng chính xác dài giờ.",
-    "Tích hợp Auto-Ducking thông minh cho chế độ MIX (Video + Mic): tự động hạ nhỏ tiếng Video khi nói vào Mic và khôi phục mượt khi ngừng nói.",
-    "Tối ưu chuyển cảnh Fade Playlist theo đồng bộ khung hình phần cứng, loại bỏ chớp hình đầu video và tự bỏ qua tệp lỗi.",
-    "Tăng cường bảo mật vận hành ngầm và ổn định hiệu năng khi đổi bài liên tục trên Popup nổi."
+    "Xử lý dứt điểm lỗi lưu tiếng bài trước khi chuyển sang video không có âm thanh",
+    "Giữ mượt mức Mic & Auto-Ducking không khực tiếng khi tự động đổi bài ở chế độ Mic + Video",
+    "Khắc phục lỗi tắt nút nổi ngầm trên Android 12-17 khi nạp thêm video từ Popup",
+    "Tối ưu chuyển đổi trực tiếp Camera Ảo <-> Camera Thật và giữ chuẩn 30 FPS trên video VFR/không lặp",
+    "Chuẩn hóa thời điểm chuyển cảnh Crossfade theo mọi tốc độ phát (0.5x - 2.0x) & giữ nét FBO theo luồng Live chính"
   ]
 }
