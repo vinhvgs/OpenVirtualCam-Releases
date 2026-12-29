@@ -1,14 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "3.02",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.02/OpenVirtualCam-v3.02.apk",
-  "sha256": "b1dd89a5fd183a6ef78e5ed7dcd7679e6f04f07729cc8f9b75b0df4f9e60b426",
-  "signature": "MEUCIQC1TmjhUjF9R26Ir5e/3jVFkdVYERzXjdHyK/Jhujb0EgIgE2/ijLfTcQ81YPgxKHKDce53Ol88Qp6N69YkcuxgfOU=",
+  "versionCode": 35,
+  "versionName": "3.04",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.04/OpenVirtualCam-v3.04.apk",
+  "sha256": "70fe46548ea77ba42fd85fc3c200a775005f4f4ca4a6afb419e8d15ec7400238",
+  "signature": "MEUCIQC9PTKpgPIrq5+b8yTkrvy/og3a/NW6CYkeJ1ZvXP5SugIgatbLOHO717r7IsodLbQD/4dETKd5LzRoDwRsYuQC208=",
   "notes": [
-    "Xử lý dứt điểm lỗi lưu tiếng bài trước khi chuyển sang video không có âm thanh",
-    "Giữ mượt mức Mic & Auto-Ducking không khực tiếng khi tự động đổi bài ở chế độ Mic + Video",
-    "Khắc phục lỗi tắt nút nổi ngầm trên Android 12-17 khi nạp thêm video từ Popup",
-    "Tối ưu chuyển đổi trực tiếp Camera Ảo <-> Camera Thật và giữ chuẩn 30 FPS trên video VFR/không lặp",
-    "Chuẩn hóa thời điểm chuyển cảnh Crossfade theo mọi tốc độ phát (0.5x - 2.0x) & giữ nét FBO theo luồng Live chính"
+    "Hỗ trợ nhận luồng video H.264 real-time qua cáp USB ADB từ LiveBox Digital Human Studio (NVENC ~2ms -> Camera2/Camera1 MediaCodec độ trễ cực thấp).",
+    "Tự động chuyển mượt sang luồng Digital Human khi PC kết nối và tự về video tĩnh MP4 khi PC ngừng phát."
   ]
 }
