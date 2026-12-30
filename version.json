@@ -1,12 +1,12 @@
 {
-  "versionCode": 36,
-  "versionName": "3.05",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.05/OpenVirtualCam-v3.05.apk",
-  "sha256": "06cd790155579ef7fdcc6bdb68fe18b8cbf6adc107eafb229afd37e05c204574",
-  "signature": "MEUCIQCBz2e6SsRolQKwmoK8Wwy9yALTsEMR0S1wsn8yfxCcewIgNwapPoVmEaw8AY462QhLsfHH+ji3zN9XdPxCqZQH8vg=",
+  "versionCode": 37,
+  "versionName": "3.06",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.06/OpenVirtualCam-v3.06.apk",
+  "sha256": "dcd776c5e3f091737f0ec432d3d1c7282b3bbd6bce137179dd62d1e57183f7a8",
+  "signature": "MEUCIBItFG/G26CJYicQK0jpA5vUaKIt4jZvQu8ul2StYX+AAiEA5qGbzsLzVcqmkki9o1Rz29hQRJIIkzxNwMVh5VgEeJ8=",
   "notes": [
-    "Sua triet de loi audio ADB phat cau cu truoc khi moi map may: AudioInjector da xoa sach hang doi RAM (NativeAudio.clearTtsQueue) khi nhan tts_clear",
-    "Dong bo thoi gian thuc (bootMs + replace) cho luong Live Digital Human: tu bo clip qua han & tua dung vi tri moi khi bam ghi hinh giua chung, giam do tre poll tu 200ms xuong 35ms",
-    "Sua loi chong con tro AudioRecord obtainBuffer (ttsMixedUntilRaw) o che do am thanh VIDEO va tu tat tieng file MP4 cu khi dang stream Digital Human"
+    "Sua triet de loi do/treo hinh giua chung khi ghi hinh hoac livestream Digital Human qua ADB: cache kiem tra bao mat NativeGuard 20s (het bao SELinux /proc/net/tcp 60 lan/giay)",
+    "Chong sap pipeline do nhieu Binder IPC tam thoi: ConfigBridge giu cau hinh tot gan nhat trong 3.5s, Camera2Hooker khong bao gio bo roi lenh bat lai",
+    "Giu khung hinh cuoi & tu noi lai khi PC khoi dong lai san khau hoac cap USB chap chon (khong tat ngang Camera2 session giua phien live) + tu dong bat cong tac Camera Ao khi PC ket noi ADB"
   ]
 }
