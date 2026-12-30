@@ -1,11 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "3.04",
-  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.04/OpenVirtualCam-v3.04.apk",
-  "sha256": "70fe46548ea77ba42fd85fc3c200a775005f4f4ca4a6afb419e8d15ec7400238",
-  "signature": "MEUCIQC9PTKpgPIrq5+b8yTkrvy/og3a/NW6CYkeJ1ZvXP5SugIgatbLOHO717r7IsodLbQD/4dETKd5LzRoDwRsYuQC208=",
+  "versionCode": 36,
+  "versionName": "3.05",
+  "apkUrl": "https://github.com/vinhvgs/OpenVirtualCam-Releases/releases/download/v3.05/OpenVirtualCam-v3.05.apk",
+  "sha256": "06cd790155579ef7fdcc6bdb68fe18b8cbf6adc107eafb229afd37e05c204574",
+  "signature": "MEUCIQCBz2e6SsRolQKwmoK8Wwy9yALTsEMR0S1wsn8yfxCcewIgNwapPoVmEaw8AY462QhLsfHH+ji3zN9XdPxCqZQH8vg=",
   "notes": [
-    "Hỗ trợ nhận luồng video H.264 real-time qua cáp USB ADB từ LiveBox Digital Human Studio (NVENC ~2ms -> Camera2/Camera1 MediaCodec độ trễ cực thấp).",
-    "Tự động chuyển mượt sang luồng Digital Human khi PC kết nối và tự về video tĩnh MP4 khi PC ngừng phát."
+    "Sua triet de loi audio ADB phat cau cu truoc khi moi map may: AudioInjector da xoa sach hang doi RAM (NativeAudio.clearTtsQueue) khi nhan tts_clear",
+    "Dong bo thoi gian thuc (bootMs + replace) cho luong Live Digital Human: tu bo clip qua han & tua dung vi tri moi khi bam ghi hinh giua chung, giam do tre poll tu 200ms xuong 35ms",
+    "Sua loi chong con tro AudioRecord obtainBuffer (ttsMixedUntilRaw) o che do am thanh VIDEO va tu tat tieng file MP4 cu khi dang stream Digital Human"
   ]
 }
